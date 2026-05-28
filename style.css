@@ -1,0 +1,86 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#ffffff;
+    font-family:Arial, sans-serif;
+}
+
+/* CONTAINER */
+
+.container{
+    position:relative;
+    width:100%;
+    max-width:760px;
+    margin:auto;
+}
+
+/* MAIN IMAGE */
+
+.main-image{
+    width:100%;
+    display:block;
+}
+
+/* BUTTONS */
+
+.buy-btn,
+.learn-btn{
+    position:absolute;
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+    border-radius:50px;
+    transition:0.3s;
+}
+
+/* HOVER EFFECT */
+
+.buy-btn:hover,
+.learn-btn:hover{
+    transform:scale(1.05);
+}
+
+/* FIRST BUY BUTTON */
+
+.btn1{
+    top:25%;
+    right:7%;
+
+    background:#5b1fa6;
+
+    padding:14px 30px;
+    border:4px solid white;
+
+    font-size:18px;
+}
+
+/* SECOND BUY BUTTON */
+
+.btn2{
+    top:60.4%;
+    right:8%;
+
+    background:#2563eb;
+
+    padding:14px 30px;
+    border:4px solid white;
+
+    font-size:18px;
+}
+
+/* LEARN MORE BUTTON */
+
+.learn-btn{
+    bottom:3%;
+    left:8%;
+
+    background:#2e7d32;
+
+    padding:14px 28px;
+
+    font-size:18px;
+}
